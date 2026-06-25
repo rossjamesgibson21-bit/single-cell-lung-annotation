@@ -1,0 +1,15 @@
+# Data and large derived objects — not committed (see data/README.md)
+raw_counts/
+data/*.csv
+data/*.csv.gz
+*.csv
+*.csv.gz
+*.h5ad
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+env/
